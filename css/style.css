@@ -1,0 +1,352 @@
+/*Кольори #F2F3F5 сірий #FFFFFF білий #E1E4E8 #1B1F24 #5F6873 #C8102E */
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #1B1F24;
+  background-color: #F2F3F5;
+}
+/* контейнер */
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+/*заголовки */
+h1, h2, h3 {
+  margin-top: 0;
+  line-height: 1.25;
+}
+h2 {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+h3 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+p {
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+a {
+  color: #C8102E;
+}
+strong {
+  font-weight: 700;
+}
+/*шапка */
+.site-header {
+  background-color: #FFFFFF;
+  border-bottom: 1px solid #E1E4E8;
+}
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 14px 0;
+}
+.logo h1 {
+  font-size: 26px;
+  margin-bottom: 2px;
+}
+.logo h1 a {
+  color: #1B1F24;
+  text-decoration: none;
+}
+.logo p {
+  margin: 0;
+  font-size: 14px;
+  color: #5F6873;
+}
+.main-nav > ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.main-nav a {
+  font-size: 15px;
+  font-weight: 600;
+  color: #3A424C;
+  text-decoration: none;
+}
+/* мейн блок */
+.hero {
+  padding: 48px 0;
+  background-color: #FFFFFF;
+  border-bottom: 1px solid #E1E4E8;
+}
+.hero h2 {
+  max-width: 650px;
+  font-size: 34px;
+  margin-bottom: 12px;
+}
+.hero-text {
+  max-width: 560px;
+  color: #5F6873;
+}
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 20px;
+}
+.btn {
+  display: inline-block;
+  padding: 11px 20px;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+}
+.btn-red {
+  background-color: #C8102E;
+  color: #FFFFFF;
+}
+.btn-outline {
+  background-color: #FFFFFF;
+  border-color: #C9CED6;
+  color: #1B1F24;
+}
+/*секції і блоки*/
+.section {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 44px 0 10px;
+}
+.white-box {
+  padding: 22px 26px;
+  background-color: #FFFFFF;
+  border: 1px solid #E1E4E8;
+  border-radius: 4px;
+}
+.white-box p:last-child {
+  margin-bottom: 0;
+}
+.note {
+  margin-top: 16px;
+  font-size: 15px;
+  color: #5F6873;
+}
+/*Grid */
+.features {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px 18px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.feature {
+  padding: 20px 22px 18px;
+  background-color: #FFFFFF;
+  border: 1px solid #E1E4E8;
+  border-radius: 4px;
+}
+.feature p {
+  margin: 0;
+  font-size: 15px;
+  color: #5F6873;
+}
+.cars-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px 22px;
+}
+.car-card {
+  padding: 14px 16px 18px;
+  background-color: #FFFFFF;
+  border: 1px solid #E1E4E8;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px 0 #E6E8EB;
+  overflow: hidden;
+}
+.car-photo {
+  height: 170px;
+  margin: -14px -16px 14px;
+  background-color: #DFE2E6;
+}
+.car-card h3 {
+  margin-bottom: 2px;
+}
+.car-date {
+  font-size: 13px;
+  color: #5F6873;
+}
+/*характеристики тачки */
+.car-card ul {
+  margin: 0 0 12px;
+  padding: 10px 0 0 18px;
+  border-top: 1px solid #E1E4E8;
+  font-size: 14px;
+  color: #3A424C;
+}
+.car-price {
+  font-size: 17px;
+}
+.car-price strong {
+  font-size: 21px;
+  color: #C8102E;
+}
+/*табличка */
+.table-box {
+  margin: 0;
+  overflow-x: auto;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #FFFFFF;
+  border: 1px solid #E1E4E8;
+}
+th,
+td {
+  padding: 13px 16px;
+  border-bottom: 1px solid #E1E4E8;
+  text-align: left;
+}
+th {
+  width: 40%;
+  background-color: #F8F9FA;
+  font-weight: 600;
+}
+/* здав авто */
+.steps {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style-position: inside;
+}
+.steps li {
+  padding: 18px;
+  background-color: #FFFFFF;
+  border: 1px solid #E1E4E8;
+  border-radius: 4px;
+  font-size: 15px;
+}
+.steps li::marker {
+  font-weight: 700;
+  color: #1B1F24;
+}
+/* футер */
+.seller {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  width: 90%;
+  max-width: 1100px;
+  margin: 40px auto 56px;
+  padding: 22px 26px;
+  background-color: #FFFFFF;
+  border: 1px solid #E1E4E8;
+  border-radius: 4px;
+}
+.seller h2 {
+  font-size: 20px;
+  margin-bottom: 6px;
+}
+.seller p {
+  margin: 0;
+}
+.seller-phone {
+  font-weight: 700;
+  white-space: nowrap;
+}
+.site-footer {
+  padding: 40px 0 26px;
+  background-color: #1B1F24;
+  color: #C3C8CF;
+  font-size: 15px;
+}
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+.site-footer h2 {
+  font-size: 18px;
+  color: #FFFFFF;
+}
+.site-footer address {
+  font-style: normal;
+}
+.site-footer address p {
+  margin-bottom: 6px;
+}
+.site-footer a {
+  color: #FFFFFF;
+}
+.copyright {
+  font-size: 13px;
+  opacity: 0.6;
+}
+/* адаптивність */
+/* до 900px */
+@media screen and (max-width: 900px) {
+  .header-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .hero h2 {
+    font-size: 28px;
+  }
+  .cars-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .steps {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+/* до 600px */
+@media screen and (max-width: 600px) {
+  h2 {
+    font-size: 22px;
+  }
+  .hero {
+    padding: 32px 0;
+  }
+  .hero h2 {
+    font-size: 24px;
+  }
+  .main-nav > ul {
+    gap: 8px 14px;
+  }
+  .features,
+  .cars-grid,
+  .steps {
+    grid-template-columns: 1fr;
+  }
+  .white-box {
+    padding: 18px;
+  }
+  .seller {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 18px;
+  }
+  th,
+  td {
+    padding: 10px 12px;
+    font-size: 14px;
+  }
+  .footer-inner {
+    flex-direction: column;
+  }
+}
